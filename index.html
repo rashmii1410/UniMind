@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniMind | Student Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div>
+                <h1>UniMind</h1>
+                <p>Your personal student productivity assistant</p>
+            </div>
+            <span class="tag">STUDENT DASHBOARD</span>
+        </header>
+
+        <section class="welcome">
+            <h2>Stay focused. Stay organized.</h2>
+            <p>Plan your work, manage deadlines and track your progress.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <p>Total Tasks</p>
+                <h2 id="totalTasks">0</h2>
+            </div>
+            <div class="stat-card">
+                <p>Completed</p>
+                <h2 id="completedTasks">0</h2>
+            </div>
+            <div class="stat-card">
+                <p>Pending</p>
+                <h2 id="pendingTasks">0</h2>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Add a New Task</h2>
+
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter assignment or task"
+                    maxlength="100"
+                    required
+                >
+
+                <input
+                    type="date"
+                    id="deadlineInput"
+                    required
+                >
+
+                <button type="submit">+ Add Task</button>
+            </form>
+        </section>
+
+        <section class="task-section">
+            <div class="list-heading">
+                <h2>My Tasks</h2>
+                <span id="taskCount">0 tasks</span>
+            </div>
+
+            <div id="taskList">
+                <p class="empty">No tasks yet. Add your first task!</p>
+            </div>
+        </section>
+
+        <section class="progress-section">
+            <h2>Overall Progress</h2>
+            <div class="progress-bg">
+                <div id="progressBar"></div>
+            </div>
+            <p id="progressText">0% completed</p>
+        </section>
+
+        <footer>
+            <p>Organize your day. Achieve your goals.</p>
+            <small>UniMind | Student Productivity Project</small>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
